@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773149216865",
+    "project_id": "fir-inappmsg-4f77e",
+    "storage_bucket": "fir-inappmsg-4f77e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773149216865:android:c6c65aa7f3e0bc191c9a20",
+        "android_client_info": {
+          "package_name": "com.kn.firebaseinappmsg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8KdIPNUzoE5BB2B6Y5YjUiGUsbN9py_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
